@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "SSPD"
+authors = [
+    { name = "Michael Ketter", email = "michael.ketter@tuwien.ac.at" },
+]
+description = "package to perform stochastic saddle point dynamics"
+license = { text = "Apache License 2.0" }
+classifiers=[
+    "Development Status :: 3 - Alpha",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Programming Language :: Python :: 3"
+]
+requires-python = ">=3.8"
+dependencies = [
+    "ase>=3.23.0,<4.0",
+    "jax==0.4.30",
+    "numpy>=1.26.4,<3.0",
+    "scipy>=1.13.1,<3.0",
+    "mace-torch==0.3.6",
+    "torch==2.4.0"
+]
+readme = "README.md"
+dynamic = ["version"]
+
+[tool.setuptools.packages.find]
+where = ["./src"]
+
+[tool.setuptools.dynamic]
+version = {attr = "SSPD.__version__"}
