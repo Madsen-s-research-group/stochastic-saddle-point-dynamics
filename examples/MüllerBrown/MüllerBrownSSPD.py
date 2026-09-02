@@ -1,6 +1,6 @@
 import sys
 from SSPD.SSPD import SSPD
-from SSPD.SSPD.calculator import MüllerBrownPotential
+from SSPD.calculator import MüllerBrownPotential
 
 import argparse
 import pickle

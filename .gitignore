@@ -233,6 +233,8 @@ tags
 
 # End of https://www.gitignore.io/api/vim,macos,emacs,python,visualstudiocode
 
+uv.lock
+
 *.pickle
 *.ipynb
 *.model

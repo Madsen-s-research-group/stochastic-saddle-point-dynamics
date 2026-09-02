@@ -18,7 +18,7 @@ classifiers=[
     "Topic :: Scientific/Engineering :: Physics",
     "Programming Language :: Python :: 3"
 ]
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 dependencies = [
     "ase>=3.23.0,<4.0",
     "jax==0.4.30",

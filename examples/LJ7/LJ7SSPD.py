@@ -1,7 +1,7 @@
 import sys
 
 from SSPD.SSPD import SSPD
-from SSPD.SSPD.calculator import LJClusterCalculator
+from SSPD.calculator import LJClusterCalculator
 
 import argparse
 import pickle

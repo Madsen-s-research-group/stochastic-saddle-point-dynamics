@@ -1,6 +1,6 @@
 import sys
 from SSPD.SSPD import SSPD
-from SSPD.SSPD.calculator import MACEModel
+from SSPD.calculator import MACEModel
 
 
 import argparse
