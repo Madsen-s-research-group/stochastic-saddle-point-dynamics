@@ -8,10 +8,21 @@ transition-state regions of a potential energy surface (NVT, fixed cell).
 
 ## Install
 
+Requires Python >= 3.12 (torch-sim-atomistic >= 0.4 does not support 3.11).
+
+Install `torch` for your platform/CUDA version first.
+
 ```bash
-pip install -e .            # ase, numpy, scipy, h5py, matplotlib
-pip install torch torch-sim # plus mace-torch for the MACE calculator/runners
+pip install -e ".[mace]"
 ```
+
+In case of CUDA 12, use the `cu12` extra:
+
+```bash
+pip install torch --index-url https://download.pytorch.org/whl/cu126
+pip install -e ".[mace,cu12]"
+```
+
 
 ## Quick start
 
