@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "torch_SSPD"
 authors = [
     { name = "Michael Ketter" },
-    { name = "Sandro Wagner" },
+    { name = "Sandro Wieser" },
 ]
 description = "package to perform stochastic saddle point dynamics"
 license = { text = "MIT" }
